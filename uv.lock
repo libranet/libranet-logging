@@ -1570,15 +1570,15 @@ sdist = { url = "https://files.pythonhosted.org/packages/52/5c/cafa97944de55738a
 
 [[package]]
 name = "pytest-click"
-version = "1.1.0"
+version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "pytest" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ec/ec/bca3cd29ba2b025ae41666b851f6ff05fb77cb4c13719baaeda6a757772a/pytest_click-1.1.0.tar.gz", hash = "sha256:fdd9f6721f877dda021e7c5dc73e70aecd37e5ed23ec6820f8a7b3fd7b4f8d30", size = 5054, upload-time = "2022-02-11T09:09:35.169Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/39/b2/fd10c79e1c64327cc4ffed580d53ce35f7bf78a8130ded112239d5e8b5d0/pytest_click-2.0.0.tar.gz", hash = "sha256:12e314617a3d88b416d48d5afb869da75992dc08bed948d6214fff921b26daf6", size = 4457, upload-time = "2026-11-20T11:17:54.64Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/1a/eb53371999b94b3c995c00117f3a232dbf6f56c7152a52cf3e3777e7d49d/pytest_click-1.1.0-py3-none-any.whl", hash = "sha256:eade4742c2f02c345e78a32534a43e8db04acf98d415090539dacc880b7cd0e9", size = 4110, upload-time = "2022-02-11T09:09:33.922Z" },
+    { url = "https://files.pythonhosted.org/packages/00/6e/16f8f240fb15e5c29b0b97e8272f9ac8104f8f85e0451f269195e7eceef6/pytest_click-2.0.0-py3-none-any.whl", hash = "sha256:fdc69f40139de0476feac420f450c84eac8a5ad182ce467d661f7dcaf303656b", size = 4160, upload-time = "2026-11-20T11:17:53.519Z" },
 ]
 
 [[package]]
